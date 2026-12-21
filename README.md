@@ -1,6 +1,5 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Shivam%20Kumar&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%2FML%20%26%20Full%20Stack%20Developer&descAlignY=60" width="100%" alt="Shivam Kumar, AI/ML and Full Stack Developer" />
-</p>
+<h1 align="center">Hi 👋, I'm Shivam Kumar</h1>
+<h3 align="center">AI/ML &amp; Full Stack Developer</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=800&color=2F81F7&center=true&vCenter=true&width=600&lines=B.Tech+IT+student+at+MITS+Gwalior;Building+practical+tech+for+real+problems;Top+5+at+Black+Box+Hackathon;Open+to+internships+and+collaboration" alt="Typing introduction" />
@@ -54,8 +53,4 @@
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=ShivamShivaay2005&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" width="100%" alt="" />
 </p>
