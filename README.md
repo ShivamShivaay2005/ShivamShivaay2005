@@ -1,95 +1,61 @@
-<h1 align="center">Hi 👋, I'm Shivam Kumar</h1>
-
-<h3 align="center">
-B.Tech IT Student | C++ & DSA | Learning Full Stack Development | Exploring AI/ML
-</h3>
-
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ShivamShivaay2005&label=Profile%20Views&style=flat" alt="Profile Views" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Shivam%20Kumar&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%2FML%20%26%20Full%20Stack%20Developer&descAlignY=60" width="100%" alt="Shivam Kumar, AI/ML and Full Stack Developer" />
 </p>
 
----
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=800&color=2F81F7&center=true&vCenter=true&width=600&lines=B.Tech+IT+student+at+MITS+Gwalior;Building+practical+tech+for+real+problems;Top+5+at+Black+Box+Hackathon;Open+to+internships+and+collaboration" alt="Typing introduction" />
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/shivam-kumar-a818053b9/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:sshivamkumarr2005@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=ShivamShivaay2005&label=Profile%20Views&style=for-the-badge" alt="Profile views" />
+</p>
 
 ## 👨‍💻 About Me
 
-- 🎓 B.Tech Information Technology student at **MITS Gwalior**
-- 💻 Currently practising **C++ and Data Structures & Algorithms**
-- 🌐 Learning **Full Stack Web Development**
-- 🤖 Exploring **Artificial Intelligence and Machine Learning**
-- 🛠️ Building projects to improve my development skills
-- 🚀 Interested in internships, hackathons and collaborative projects
-- 📚 Currently following the **Striver A2Z DSA Sheet**
-- 🎯 Expected graduation: **2028**
+- 🎓 Third-year **B.Tech IT** student at **MITS Gwalior** (class of 2028)
+- 🌾 I like building useful solutions, especially for farming and rural India
+- 📚 Practising **C++ and DSA** with the Striver A2Z sheet
+- 🤝 Looking for **internships, hackathons and team projects**
 
----
+## 🚀 Featured Projects
 
-## 🤝 Connect With Me
+| Project | What it does | Built with |
+|---|---|---|
+| 🌾 **Nyay Setu AI**<br>🏆 Top 5, Black Box Hackathon | Checks farmers' crop-loss claims using AI photo checks, weather data and tamper-proof records | React, TypeScript, Node.js, Gemini, Ethereum testnet |
+| 📄 **Intelligent Resume Analyzer** | Scores and ranks resumes against a job, then writes a report | Python, Streamlit, Plotly, Docker |
+| 🗂️ **DocVCS** | Saves document versions, merges changes and flags conflicts | Flask, SQLite, Bootstrap |
+| 🎯 **Student Performance Prediction** | Predicts results from study hours, attendance and past grades | scikit-learn, Django |
+| 🎬 **Movie Recommender & Fake News Detection** | Suggests similar movies and flags fake news | Python, NLP |
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/shivam-kumar-a818053b9/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=linkedin" height="40" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/ShivamShivaay2005" target="_blank">
-    <img src="https://skillicons.dev/icons?i=github" height="40" alt="GitHub" />
-  </a>
-</p>
+## 🛠️ Tech Stack
 
----
+**Languages**<br>
+<img src="https://skillicons.dev/icons?i=python,cpp,js,ts,java,html,css" alt="Python, C++, JavaScript, TypeScript, Java, HTML, CSS" />
 
-## 💻 Tech Stack
+**Web**<br>
+<img src="https://skillicons.dev/icons?i=react,tailwind,bootstrap,nodejs,express,flask,django" alt="React, Tailwind, Bootstrap, Node.js, Express, Flask, Django" />
 
-### Languages
+**Data and Tools**<br>
+<img src="https://skillicons.dev/icons?i=sklearn,mysql,sqlite,git,github,vscode" alt="scikit-learn, MySQL, SQLite, Git, GitHub, VS Code" />
 
-<p>
-  <img src="https://skillicons.dev/icons?i=cpp,python,html,css" />
-</p>
+## 🏅 Highlights
 
-### Tools and Platforms
+- GenAI Developer Internship, HiDevs (Just GenAI, Inc.)
+- NPTEL Introduction to Large Language Models, Elite + Silver (76/100)
+- Communications & Social Media Head, GirlScript X Gwalior
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
-</p>
-
----
-
-## 🌱 Currently Learning
-
-- Data Structures and Algorithms
-- Full Stack Web Development
-- Python for AI and Machine Learning
-- Git and GitHub
-- Building real-world projects
-
----
-
-## 📊 GitHub Stats
+## 📊 GitHub Activity
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=ShivamShivaay2005&show_icons=true&theme=github_dark&hide_border=true" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShivamShivaay2005&layout=compact&theme=github_dark&hide_border=true" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ShivamShivaay2005&theme=github_dark" alt="GitHub profile summary" />
 </p>
 
----
-
-## 🔥 GitHub Streak
-
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=ShivamShivaay2005&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=ShivamShivaay2005&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
 </p>
 
----
-
-## 📌 Featured Work
-
-- C++ Micro Projects
-- Data Structures and Algorithms Lab Programs
-- Python Learning Repository
-- AI/ML Projects — coming soon
-- Full Stack Development Projects — coming soon
-
----
-
 <p align="center">
-  <b>Learning consistently, building projects and improving one step at a time.</b>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" width="100%" alt="" />
 </p>
